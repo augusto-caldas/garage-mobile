@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">Project 1</string>
+    <string name="welcome">Welcome to the Garage App</string>
+    <string name="start">Start</string>
+    <string name="chooseOption">Please Choose an Option</string>
+    <string name="cars">Cars</string>
+    <string name="bikers">Bikes</string>
+    <string name="others">Others</string>
+    <string name="vehicleImage">Vehicle banner image</string>
+    <string name="goBack">Go Back</string>
+    <string name="returnToHome">Home Page</string>
+    <string name="goToWebpage">Website</string>
+    <string name="websiteUrl">https://www.donedeal.ie/</string>
+    <string-array name="carsNames">
+        <item>Ford Kuga Zetec</item>
+        <item>Toyota AE86</item>
+        <item>Subaru Impreza</item>
+        <item>Volvo XC60 D4</item>
+        <item>Land Rover Defender</item>
+        <item>Suzuki Swift</item>
+        <item>BMW 320D</item>
+        <item>Skoda Octavia</item>
+        <item>Volvo S40</item>
+    </string-array>
+    <string-array name="bikesNames">
+        <item>Yamaha Mt70</item>
+        <item>Yamaha Fazer 600</item>
+        <item>Honda CBF1000</item>
+        <item>Suzuki GSXR k4</item>
+        <item>Harley Davidson</item>
+    </string-array>
+    <string-array name="otherNames">
+        <item>Scania R450</item>
+        <item>Actros 2545</item>
+        <item>Volvo FH 500</item>
+        <item>Kone Sliding Trailer</item>
+    </string-array>
+    <string name="donegal">Co. Donegal</string>
+    <string name="cork">Co. Cork</string>
+    <string name="meath">Co. Meath</string>
+    <string name="dublin">Co. Dublin</string>
+    <string name="antrim">Co. Antrim</string>
+    <string name="kildare">Co. Kildare</string>
+    <string name="sligo">Co. Sligo</string>
+    <string name="carlow">Co. Carlow</string>
+    <string name="tipperary">Co. Tipperary</string>
+    <string name="monaghan">Co. Monaghan</string>
+    <string name="armagh">Co. Armagh</string>
+</resources>

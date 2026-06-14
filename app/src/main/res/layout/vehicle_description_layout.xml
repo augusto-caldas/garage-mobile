@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    tools:context=".VehicleDescriptionActivity">
+
+    <ImageView
+        android:id="@+id/vehicleImageDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:contentDescription="@string/vehicleImage"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:layout_marginStart="2sp"
+        android:id="@+id/vehicleNameDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="360dp"
+        android:fontFamily="monospace"
+        android:textColor="@color/text"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toTopOf="@+id/vehicleYearDescription"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/vehicleCountyDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="monospace"
+        android:textColor="@color/text"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/vehicleYearDescription"
+        app:layout_constraintTop_toBottomOf="@+id/vehiclePriceDescription" />
+
+    <TextView
+        android:layout_marginStart="2sp"
+        android:id="@+id/vehicleYearDescription"
+        android:layout_width="150dp"
+        android:layout_height="wrap_content"
+        android:fontFamily="monospace"
+        android:textColor="@color/text"
+        android:textSize="16sp"
+        app:layout_constraintBaseline_toBaselineOf="@+id/vehicleCountyDescription"
+        app:layout_constraintEnd_toStartOf="@+id/vehicleCountyDescription"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:layout_marginStart="2sp"
+        android:id="@+id/vehiclePriceDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:fontFamily="monospace"
+        android:textColor="@color/text"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/vehicleNameDescription" />
+
+    <Button
+        android:id="@+id/returnToList"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="1dp"
+        android:layout_marginEnd="13dp"
+        android:text="@string/goBack"
+        app:layout_constraintBaseline_toBaselineOf="@+id/returnToHome"
+        app:layout_constraintEnd_toStartOf="@+id/returnToHome"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/returnToHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="112dp"
+        android:layout_marginEnd="13dp"
+        android:layout_marginBottom="80dp"
+        android:text="@string/returnToHome"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/goToWebpage"
+        app:layout_constraintStart_toEndOf="@+id/returnToList"
+        app:layout_constraintTop_toBottomOf="@+id/vehicleCountyDescription" />
+
+    <Button
+        android:id="@+id/goToWebpage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/goToWebpage"
+        app:layout_constraintBaseline_toBaselineOf="@+id/returnToHome"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/returnToHome" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

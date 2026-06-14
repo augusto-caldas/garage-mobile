@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:layout_marginTop="10dp"
+        android:id="@+id/vehicleImageView"
+        android:layout_width="180dp"
+        android:layout_height="140dp"
+        android:layout_marginEnd="10dp"
+        android:contentDescription="@string/vehicleImage"/>
+
+    <TextView
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:id="@+id/vehicleName"
+        android:layout_toEndOf="@id/vehicleImageView"
+        android:textColor="@color/text"
+        android:fontFamily="monospace"
+        android:textSize="18sp"/>
+
+    <TextView
+        android:id="@+id/vehiclePrice"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/divisionLine"
+        android:layout_toEndOf="@id/vehicleImageView"
+        android:fontFamily="monospace"
+        android:textColor="@color/text"
+        android:textSize="16sp" />
+
+    <LinearLayout
+        android:id="@+id/divisionLine"
+        android:layout_width="match_parent"
+        android:layout_height="10dp"
+        android:layout_below="@id/vehicleImageView"
+        android:background="@color/background"
+        android:orientation="horizontal" />
+</RelativeLayout>
